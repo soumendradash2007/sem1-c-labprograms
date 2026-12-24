@@ -5,7 +5,8 @@ void strconc( char s1[50], char s2[50]);
 void strcomp( char s1[50], char s2[50]);
 
 int main() {
-	char s1[50], s2[50], l1, l2;
+	char s1[50], s2[50];
+	int l1, l2;
 	printf("FIRST STRING: \n");
 	scanf("%s", &s1);
 	printf("SECOND STRING: \n");
